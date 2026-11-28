@@ -1,0 +1,15 @@
+{
+  "scope": "Approved internal source access only; public redistribution approval pending",
+  "files": {
+    "JR.glb": {
+      "bytes": 2997220,
+      "sha256": "ec645a913a148b87fb8ce32a710304c951854918ca720b2c48cc8311070aa5a6",
+      "source": "JR Universal Character Kit R01 (reconstructed rig)"
+    },
+    "Museum_P25.glb": {
+      "bytes": 2537172,
+      "sha256": "cdec5b116f875580fe26316bc0bab50c6876f7499cde9d5b88dd69625800b2ef",
+      "source": "Brooklyn Museum P25 miniature"
+    }
+  }
+}

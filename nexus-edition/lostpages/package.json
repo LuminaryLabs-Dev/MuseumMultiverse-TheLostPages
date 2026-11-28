@@ -1,0 +1,8 @@
+{
+  "name": "lost-pages-nexus-first-playable-candidate",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node tests/playthrough.mjs"
+  }
+}

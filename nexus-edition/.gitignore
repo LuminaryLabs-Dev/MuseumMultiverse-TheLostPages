@@ -1,0 +1,6 @@
+/dist/
+/lostpages/assets/*.glb
+/lostpages/playthrough-summary.json
+/lostpages/review_states.json
+/build-check.json
+/evidence/
