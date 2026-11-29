@@ -41,3 +41,16 @@ python3 -m http.server 8080 --bind 127.0.0.1 --directory dist
 ```
 
 Open `http://127.0.0.1:8080/lostpages/book/`. The optional `--comic` build copies only the explicit runtime inventory, adds the reader link to the generated museum index, and keeps the internal release gate closed. `node build.mjs` without the option continues to build the original first playable. Actual browser, mobile touch/performance, source asset redistribution, final lighting and full-game release remain unqualified; do not treat this source integration or an HTTP receipt as publication approval.
+
+## Public reader entry at `/apps/lost-pages/`
+
+The operator-selected public reader address is `https://luminarylabs.dev/apps/lost-pages/`. Its default entry displays the eight Living Comic panels. The original `?page=...`, `?hub=1`, `?play=1` and `?mock=1` launches retain the original legacy application; use `#page01`–`#page08` or `?view=comic&page=page01`–`page08` for direct comic navigation. Existing `/ar/`, `/debug/ar/`, `/book/`, `/launcher/`, `/print/` and legacy hashed assets are not replaced. The separate Nexus game at `/lostpages/` remains intact.
+
+After hydrating the exact R06 package and running `node build.mjs --comic`, generate and test the separately authorized **development preview** in an isolated, nonexistent staging directory:
+
+```sh
+node compatibility/build-living-comic.mjs /absolute/new/staging-directory SOURCE_COMMIT --authorized-preview
+node compatibility/test-living-comic.mjs /absolute/new/staging-directory
+```
+
+The generator produces only `apps/lost-pages/index.html` and a self-contained `apps/lost-pages/living-comic/` runtime. It verifies locked media bytes, retains legacy query routing, and emits a source-bound ownership manifest. The argument records operator authorization to stage a preview; it does not prove asset licenses or product acceptance. Review the exact Website diff, verify the original legacy JS/CSS blob hashes and all preserved routes, and commit only those generated files after publication authorization. Never use this preview to mark the full-game release gate passed. Retain the prior Website commit for rollback; no force-push or workflow changes.
