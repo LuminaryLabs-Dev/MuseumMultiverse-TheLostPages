@@ -4,3 +4,6 @@
 /lostpages/review_states.json
 /build-check.json
 /evidence/
+/lostpages/book/models/*.glb
+/lostpages/book/models/*.mp4
+/lostpages/book/models/*.jpg

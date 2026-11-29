@@ -1,0 +1,112 @@
+{
+  "schema": "lost-pages-living-comic/1",
+  "revision": "Living Comic R06",
+  "packageSha256": "4e6bca1d12d2a709709969a8dd3e8aaadfc624ac555e64463915a878cbd0b454",
+  "scope": "Internal candidate only; asset redistribution and runtime acceptance remain open",
+  "files": {
+    "assets/JR.glb": {
+      "bytes": 2997220,
+      "sha256": "ec645a913a148b87fb8ce32a710304c951854918ca720b2c48cc8311070aa5a6"
+    },
+    "assets/Museum_P25.glb": {
+      "bytes": 2537172,
+      "sha256": "cdec5b116f875580fe26316bc0bab50c6876f7499cde9d5b88dd69625800b2ef"
+    },
+    "book/models/LP01.glb": {
+      "bytes": 2845128,
+      "sha256": "b58af022d52069c92e46da4c54f1456aaf08e1d18367fcc40c33765db2a3b393"
+    },
+    "book/models/LP01.mp4": {
+      "bytes": 215779,
+      "sha256": "aa029a285508aaac545f978a65b8e4e49d7d156a122f71b83f35a470311e7925"
+    },
+    "book/models/LP02.glb": {
+      "bytes": 2031592,
+      "sha256": "8abb0cb3914a7e9584d07d72aa394ec53ea938bbd833c87158f15bb08f6abd73"
+    },
+    "book/models/LP02.mp4": {
+      "bytes": 278950,
+      "sha256": "45494bf6fc8e432c5a9d955d8fa3b6d07f8ec43617719d9bc8ac790fbe915005"
+    },
+    "book/models/LP03.glb": {
+      "bytes": 685560,
+      "sha256": "3f40be55a4a6c137b162fbfe6784edfbd443f598619464c524cd97b5559475b6"
+    },
+    "book/models/LP03.mp4": {
+      "bytes": 228082,
+      "sha256": "60f256b6241fd322657e4ac4d97f8e3802233ca45211d5817a21a4322d6fa147"
+    },
+    "book/models/LP04.glb": {
+      "bytes": 1178752,
+      "sha256": "8493436ed4b4e542395fa8237ed030df96e68476099eacdde4392b44ae21417f"
+    },
+    "book/models/LP04.mp4": {
+      "bytes": 255205,
+      "sha256": "998d676c95be65b2d069ed01af53958dfd83c2528d98f75d81e2dead22a5185d"
+    },
+    "book/models/LP05.glb": {
+      "bytes": 1473456,
+      "sha256": "f30bda0e2cea53a25f67ac5feeca3358287d0aeaa79740b3577a506d1476fb73"
+    },
+    "book/models/LP05.mp4": {
+      "bytes": 212647,
+      "sha256": "5de865116033e4cc575d02d8a7894131a93ae9cfb555c05c5e1c4ae38965304f"
+    },
+    "book/models/LP06.glb": {
+      "bytes": 706312,
+      "sha256": "d8fad42f1ec13ada30528f125f357c6805417851ff96972b78d0d72b537c232f"
+    },
+    "book/models/LP06.mp4": {
+      "bytes": 230282,
+      "sha256": "b8dedc7f4ded0f4eed187c0d39e8aa3ed9ce75493b1b0182992d8e6cec430d48"
+    },
+    "book/models/LP07.glb": {
+      "bytes": 846196,
+      "sha256": "6f04967ec9647505f27c253a64cfe29e7e1cf42123e65ea5344769c12a9513d2"
+    },
+    "book/models/LP07.mp4": {
+      "bytes": 228485,
+      "sha256": "eaefde0fb955bdbefbdf3f949adf09e6ab2352f1577a9a6b61e641e4f82ff48f"
+    },
+    "book/models/LP08.glb": {
+      "bytes": 1169616,
+      "sha256": "e07bd4233a7af068a37a854b6b44f07bc995cb77ce5252ad666be6d534f3e595"
+    },
+    "book/models/LP08.mp4": {
+      "bytes": 309448,
+      "sha256": "98f784b85c932248a15a656ca2ebdb3011863f74916f5456cf848a21e53b8def"
+    },
+    "book/models/page01.jpg": {
+      "bytes": 55047,
+      "sha256": "2ff0bc18e9ef7bce52b50cb05d0a289314f7b31e8ffd1965c6fafb4411eee374"
+    },
+    "book/models/page02.jpg": {
+      "bytes": 57537,
+      "sha256": "809eada6f0adb3002b1c252f1d930e3c4136fc4ecd9d23cc4e5d1cf32eb967e7"
+    },
+    "book/models/page03.jpg": {
+      "bytes": 49382,
+      "sha256": "060b1c2b0102ad3a2613b19513b92627367b226aa399c9735918f73d6cb34dca"
+    },
+    "book/models/page04.jpg": {
+      "bytes": 56648,
+      "sha256": "d51225acb438a6b1426db234e36821e50ac23e488eeccd80817cf514adb379cb"
+    },
+    "book/models/page05.jpg": {
+      "bytes": 45768,
+      "sha256": "1b04824848253da209ce248fba46857d7299dfc72af4b9a2c6f087647c84c077"
+    },
+    "book/models/page06.jpg": {
+      "bytes": 55175,
+      "sha256": "9c1d309e150f120a957cc6d6b051814bdd498b7987985a329b23afc4730ec345"
+    },
+    "book/models/page07.jpg": {
+      "bytes": 52510,
+      "sha256": "351e6088760d6d725559ca1ff66ce74a3e6b276a1a25fd4450bf875c31e1c493"
+    },
+    "book/models/page08.jpg": {
+      "bytes": 61199,
+      "sha256": "1d4da1a2367a708f487e720bc29189f9b03f8b6f56a9fc8e3466a58a960cc66c"
+    }
+  }
+}

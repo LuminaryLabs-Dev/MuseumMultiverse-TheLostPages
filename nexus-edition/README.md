@@ -25,3 +25,19 @@ Regression: 28 simulation/input/asset/presentation checks passed; 66 static file
 ## Transitional website compatibility link
 
 `compatibility/test-link.mjs` verifies the canonical URL, eight numbered aliases, eight slug aliases, and eight direct AR routes map to the already-hosted legacy application. `compatibility/build-link.mjs NEW_DIRECTORY SOURCE_COMMIT` produces generated link-only HTML/JS plus ownership manifest, not the new game. This is a temporary address bridge, not a release and not a bypass of the existing `docs/STATIC-RELEASE.md` game gate. Legacy `/apps/lost-pages/` is untouched. Never publish the internal R06 build via the bridge. The existing release tool can verify the bridge inventory when a future fully accepted game replaces it.
+
+## Living Comic R06 — source integration
+
+The new continuous single-column comic lives at `lostpages/book/`. Eight focus-driven, recessed 3D illustrations teach the exhibit objectives; demonstrations never award gameplay receipts. Page 01 links to the existing Nexus Character Map, and Pages 02–08 link to the legacy experience. The existing first-playable and compatibility build remain available.
+
+Recover the **exact internal** `Lost_Pages_R06_Vertical_Comic_Candidate.zip` from the owning project's shared-drive handoff. Its archive SHA-256 and all 26 required binary files are locked in `comic-asset-lock.json`. No recovered client binaries, Blender source, review footage or private records are committed to this public repository. With Node 22 and Python 3, from `nexus-edition/`:
+
+```sh
+python3 hydrate-comic.py /path/to/Lost_Pages_R06_Vertical_Comic_Candidate.zip
+(cd lostpages && node tests/playthrough.mjs && node book/test-comic.mjs)
+node build.mjs --comic
+node verify-build.mjs
+python3 -m http.server 8080 --bind 127.0.0.1 --directory dist
+```
+
+Open `http://127.0.0.1:8080/lostpages/book/`. The optional `--comic` build copies only the explicit runtime inventory, adds the reader link to the generated museum index, and keeps the internal release gate closed. `node build.mjs` without the option continues to build the original first playable. Actual browser, mobile touch/performance, source asset redistribution, final lighting and full-game release remain unqualified; do not treat this source integration or an HTTP receipt as publication approval.
